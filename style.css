@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(to top, #1e3c72, #2a5298);
+  color: white;
+  margin-top: 50px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#multiplier {
+  font-size: 50px;
+  margin: 20px;
+}
+
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+#balance {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+#signature {
+  position: fixed;
+  top: 10px;
+  right: 20px;
+  font-size: 28px;
+  color: green;
+  font-weight: bold;
+  z-index: 1000;
+}
+#signature {
+  text-shadow: 0 0 5px lime, 0 0 10px lime, 0 0 20px lime;
+}
+@keyframes pulseGlow {
+  0% {
+    text-shadow: 0 0 5px lime, 0 0 10px lime, 0 0 20px lime;
+    opacity: 1;
+  }
+  50% {
+    text-shadow: 0 0 15px lime, 0 0 30px lime, 0 0 45px lime;
+    opacity: 0.7;
+  }
+  100% {
+    text-shadow: 0 0 5px lime, 0 0 10px lime, 0 0 20px lime;
+    opacity: 1;
+  }
+}
